@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(20deg, #4facfe, #00f2fe);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.maincontent {
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.topportion {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#searchcity {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    background-color: #f0f0f0;
+    font-size: 16px;
+}
+
+#mysearchbutton {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    background: #4facfe;
+    color: white;
+    transition: 0.3s;
+}
+
+#mysearchbutton:hover {
+    background: #2d8cf0;
+    transform: scale(1.08);
+}
+
+.middleportion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.middleportion img {
+    width: 220px;
+    margin-bottom: 15px;
+}
+
+.middleportion h1 {
+    font-size: 60px;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.middleportion h2 {
+    font-size: 30px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.imageweather{
+    size: 200px 200px;
+}
+
+.lowerportion {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.lowerportion span {
+    flex: 1;
+    background: #f5f5f5;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    color: #333;
+    justify-content: center;
+}
